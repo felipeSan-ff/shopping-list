@@ -1,0 +1,127 @@
+
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', sans-serif; 
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 60px 20px; 
+    background-color: #e9eced;
+    height: 700px;
+}
+
+
+
+.container, .produtosAdd, .produtosExcluidos {
+    width: 100%;
+    max-width: 450px;
+    margin: 15px; 
+    border-radius: 16px; 
+    padding: 30px;
+}
+
+.container:hover, .produtosAdd:hover, .produtosExcluidos:hover {
+    box-shadow: var(--shadow-deep);
+}
+
+
+
+h1, h2, h3 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    border: 1px solid #c8d3e6;
+    padding: 12px 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #fafcff; 
+}
+
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    
+}
+
+button:hover {
+    background-color: #4a6ec5; 
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+.buttonDelet {
+    background-color: #e76f51; 
+    color: white;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 0 0 0 10px; 
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.buttonDelet:hover {
+    background-color: #d85739;
+    box-shadow: none;
+}
+
+
+.lista {
+    margin-top: 30px;
+}
+
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    padding: 12px 18px;
+    border-radius: 10px; 
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.nome {
+    font-weight: 500;
+    flex-grow: 1; 
+}
+
+.preco {
+    font-weight: 600;
+    margin-right: 15px; 
+}
+
+.riscado {
+    text-decoration: line-through; 
+    color: #95a5a6;
+}
+
+.total {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 1.4em;
+    font-weight: 700;
+    color: var(--secondary-color);
+    border-top: 2px solid #e0e0e0;
+    padding-top: 15px;
+}
