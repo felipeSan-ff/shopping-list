@@ -1,6 +1,6 @@
 # ShoppingList
 Clean Angular Shopping List using strong typing, component-driven logic and two-way binding. Includes validation, dynamic total calculation and history of deleted items. Organized state, clean UI and functional code structure show good programming practices.
-[![Netlify Status](https://api.netlify.com/api/v1/badges/25bdb899-8185-49dc-b769-51af66842723/deploy-status)](https://app.netlify.com/projects/shopping-list-felipe-01/deploys)
+
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.16.
 
